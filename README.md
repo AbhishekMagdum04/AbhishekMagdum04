@@ -37,9 +37,10 @@ const abhishek = {
 
 | Layer      | Technology   |
 |------------|--------------|
-| Automation | Selenium     |
-| Language   | Java         |
-| Testing    | API Testing  |
+| Automation Testing | Selenium Java    |
+| Language   | Java,Python,Javascript |
+|Manaula Testing | Regression,Integration,smoke,sanity |
+| Testing    | API Testing,DataBase Testing  |
 
 <p>
   <a href="https://github.com/AbhishekMagdum04/Selenium_Capston">
@@ -58,7 +59,7 @@ const abhishek = {
 **Testing & Automation**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=selenium,java,postman" alt="Testing Stack" />
+  <img src="https://skillicons.dev/icons?i=Automation Testing,Playwright,selenium,java,python,postman" alt="Testing Stack" />
 </p>
 
 ---
